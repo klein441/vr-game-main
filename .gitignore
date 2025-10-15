@@ -1,0 +1,44 @@
+# ========== Unity Generated Files ==========
+# Ignore the library folder, which contains intermediate files
+Library/
+# Ignore the Temp folder
+Temp/
+# Ignore the obj folder, which contains compiled object files
+Obj/
+# Ignore the Build folder, which contains the build results
+Build/
+Builds/
+
+# ========== User-specific Files ==========
+# User-specific files for Visual Studio
+.vs/
+# User-specific files for JetBrains Rider
+.idea/
+# User-specific files for Visual Studio Code
+.vscode/
+# User-specific Unity preferences
+*.user
+*.userprefs
+
+# ========== OS Generated Files ==========
+# MacOS generated files
+.DS_Store
+# Windows generated files
+Thumbs.db
+
+# ========== Logs ==========
+# Unity log files
+*.log
+
+# ========== Asset Bundles (optional) ==========
+# Ignore the Asset Bundles output folder
+AssetBundles/
+
+# ========== Patches and backups ==========
+# Ignore patches, backups, and other temporary files
+*.patch
+*.bak
+*.swp
+*.vsconfig
+*My project (1).sln
+*Assembly-CSharp.csproj
